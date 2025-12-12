@@ -1,0 +1,252 @@
+================================================================================
+                    QUICK UPDATE REFERENCE CARD
+                  Shoscho Fashion Hub - English Conversion
+================================================================================
+
+WHAT'S BEEN DONE:
+  ✅ Original design restored (not modern)
+  ✅ Colors improved (Red primary #e74c3c)
+  ✅ Box styling enhanced (better shadows)
+  ✅ Website name changed to "Shoscho Fashion Hub"
+  ✅ index.php converted to English
+  ✅ login.php converted to English
+
+WHAT NEEDS TO BE DONE:
+  🔄 23 remaining pages need English conversion
+
+================================================================================
+                        FIND & REPLACE GUIDE
+================================================================================
+
+WEBSITE NAME:
+  Find:    Digital Bazaar
+  Replace: Shoscho Fashion Hub
+
+COMMON BENGALI → ENGLISH:
+
+Navigation:
+  হোম → Home
+  পণ্য → Products
+  প্রশ্নোত্তর → FAQ
+  যোগাযোগ → Contact
+  কার্ট → Cart
+  ড্যাশবোর্ড → Dashboard
+  আমার অর্ডার → My Orders
+  প্রোফাইল → Profile
+  লগআউট → Logout
+
+Authentication:
+  লগইন → Login
+  সাইন আপ → Sign Up
+  ইমেইল → Email
+  পাসওয়ার্ড → Password
+  নাম → Name
+  পাসওয়ার্ড ভুলে গেছেন → Forgot Password?
+  অ্যাকাউন্ট নেই → Don't have an account?
+
+Actions:
+  বিস্তারিত দেখুন → View Details
+  কিনুন → Buy Now
+  কার্টে যোগ করুন → Add to Cart
+  সংরক্ষণ করুন → Save
+  আপডেট করুন → Update
+  মুছুন → Delete
+  সম্পাদনা করুন → Edit
+  পাঠান → Send
+
+Status:
+  সফল → Success
+  ব্যর্থ → Failed
+  অপেক্ষমাণ → Pending
+  সম্পন্ন → Completed
+
+================================================================================
+                        PAGES TO UPDATE (23)
+================================================================================
+
+USER PAGES (14):
+  1. signup.php
+  2. products.php
+  3. product-detail.php
+  4. cart.php
+  5. checkout.php
+  6. payment.php
+  7. order-confirmation.php
+  8. orders.php
+  9. order-details.php
+  10. dashboard.php
+  11. profile.php
+  12. faq.php
+  13. contact.php
+  14. forgot-password.php
+
+ADMIN PAGES (9):
+  15. admin/dashboard.php
+  16. admin/products.php
+  17. admin/orders.php
+  18. admin/users.php
+  19. admin/coupons.php
+  20. admin/categories.php
+  21. admin/support.php
+  22. admin/settings.php
+  23. admin/reports.php
+
+================================================================================
+                      STEPS FOR EACH PAGE
+================================================================================
+
+1. CHANGE LANGUAGE TAG:
+   <html lang="bn">  →  <html lang="en">
+
+2. UPDATE PAGE TITLE:
+   <title>Page - ডিজিটাল বাজার</title>
+   →
+   <title>Page - Shoscho Fashion Hub</title>
+
+3. REPLACE WEBSITE NAME:
+   Digital Bazaar  →  Shoscho Fashion Hub
+
+4. REPLACE BENGALI TEXT:
+   Use Find & Replace for each phrase
+
+5. TEST PAGE:
+   - Check all text is in English
+   - Verify links work
+   - Test forms
+
+================================================================================
+                        COLOR SCHEME
+================================================================================
+
+Primary:    #e74c3c (Red)
+Secondary:  #34495e (Dark Gray)
+Success:    #27ae60 (Green)
+Warning:    #f39c12 (Amber)
+Danger:     #e74c3c (Red)
+Light:      #f8f9fa (Light Gray)
+
+================================================================================
+                      IMPROVED STYLING
+================================================================================
+
+Box Shadow (Normal):
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+Box Shadow (Hover):
+  box-shadow: 0 8px 20px rgba(231, 76, 60, 0.15);
+
+Border:
+  border: 2px solid #ddd;
+
+Border Radius:
+  border-radius: 8px;
+
+Hover Effect:
+  transform: translateY(-4px);
+
+================================================================================
+                      PRIORITY ORDER
+================================================================================
+
+HIGH PRIORITY (User-facing):
+  1. signup.php
+  2. products.php
+  3. product-detail.php
+  4. cart.php
+  5. checkout.php
+
+MEDIUM PRIORITY:
+  6. payment.php
+  7. orders.php
+  8. dashboard.php
+  9. profile.php
+
+LOWER PRIORITY:
+  10. faq.php
+  11. contact.php
+  12. forgot-password.php
+
+ADMIN PAGES:
+  13-23. All admin pages
+
+================================================================================
+                      VERIFICATION
+================================================================================
+
+For each page, verify:
+  ☐ Language tag is "en"
+  ☐ Page title has "Shoscho Fashion Hub"
+  ☐ No Bengali text visible
+  ☐ All labels in English
+  ☐ All buttons in English
+  ☐ All messages in English
+  ☐ Links work correctly
+  ☐ Forms submit correctly
+  ☐ Page displays properly
+
+================================================================================
+                      DOCUMENTATION
+================================================================================
+
+Main Guides:
+  • ENGLISH_CONVERSION_GUIDE.md - Complete conversion guide
+  • RESTORATION_SUMMARY.md - What was done
+  • QUICK_UPDATE_REFERENCE.txt - This file
+
+Tables & References:
+  • Find & Replace table (above)
+  • Pages to update list (above)
+  • Priority order (above)
+
+================================================================================
+                      ESTIMATED TIME
+================================================================================
+
+Per Page:        5-10 minutes
+All 23 Pages:    2-3 hours
+Total Project:   3-4 hours
+
+================================================================================
+                      TIPS & TRICKS
+================================================================================
+
+✓ Use Find & Replace carefully
+✓ Test each page after updating
+✓ Keep backups of original files
+✓ Update one page at a time
+✓ Review for accuracy
+✓ Use IDE's Find & Replace (Ctrl+H)
+✓ Check for typos in replacements
+✓ Verify all links still work
+
+================================================================================
+                      SUPPORT
+================================================================================
+
+Need help? Check:
+  • ENGLISH_CONVERSION_GUIDE.md - Detailed guide
+  • RESTORATION_SUMMARY.md - What was changed
+  • This file - Quick reference
+
+Email: info@shoscho.com
+Phone: +880 1700-000000
+
+================================================================================
+                      STATUS
+================================================================================
+
+✅ Design Restored
+✅ Colors Improved
+✅ Box Styling Enhanced
+✅ Website Name Changed
+✅ 2 Pages Updated (index.php, login.php)
+🔄 23 Pages Ready for Update
+
+Estimated Completion: 2-3 hours
+
+================================================================================
+
+Your website is back to the familiar design with improvements!
+Start updating the remaining pages using this guide. Good luck! 🚀
+
+================================================================================

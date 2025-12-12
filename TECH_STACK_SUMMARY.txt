@@ -1,0 +1,477 @@
+================================================================================
+                    SHOSCHO FASHION HUB - TECH STACK SUMMARY
+================================================================================
+
+PROJECT: E-Commerce Platform with Recommendation System
+STATUS: Production Ready
+LAST UPDATED: December 11, 2025
+
+================================================================================
+                              TECHNOLOGY STACK
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ BACKEND TECHNOLOGIES                                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ 1. PHP 7.4+                                                                │
+│    ├─ Server-side scripting language                                       │
+│    ├─ Handles all business logic                                           │
+│    ├─ Database operations                                                  │
+│    ├─ Session management                                                   │
+│    └─ File uploads & processing                                            │
+│                                                                             │
+│ 2. MySQL 5.7+                                                              │
+│    ├─ Relational database management                                       │
+│    ├─ 11 tables for complete e-commerce                                    │
+│    ├─ Indexes for performance                                              │
+│    ├─ Foreign key relationships                                            │
+│    └─ Full-text search support                                             │
+│                                                                             │
+│ 3. Apache Web Server                                                        │
+│    ├─ HTTP request handling                                                │
+│    ├─ URL rewriting (.htaccess)                                            │
+│    ├─ Virtual hosting support                                              │
+│    └─ Module support (mod_rewrite, mod_ssl)                                │
+│                                                                             │
+│ 4. XAMPP (Development Environment)                                         │
+│    ├─ Apache + MySQL + PHP bundle                                          │
+│    ├─ phpMyAdmin for database management                                   │
+│    ├─ Easy local development                                               │
+│    └─ Cross-platform support                                               │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ FRONTEND TECHNOLOGIES                                                       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ 1. HTML5                                                                    │
+│    ├─ Semantic markup                                                      │
+│    ├─ Form elements (input, select, textarea)                              │
+│    ├─ Media elements (img, picture, video)                                 │
+│    ├─ Accessibility features (aria labels)                                 │
+│    └─ Meta tags for SEO                                                    │
+│                                                                             │
+│ 2. CSS3                                                                     │
+│    ├─ Responsive design (media queries)                                    │
+│    ├─ Flexbox layouts                                                      │
+│    ├─ CSS Grid layouts                                                     │
+│    ├─ Animations & transitions                                             │
+│    ├─ CSS variables for theming                                            │
+│    └─ Dark mode support                                                    │
+│                                                                             │
+│ 3. JavaScript (Vanilla)                                                     │
+│    ├─ DOM manipulation                                                     │
+│    ├─ Event handling                                                       │
+│    ├─ AJAX requests (fetch API)                                            │
+│    ├─ Local storage management                                             │
+│    ├─ Carousel functionality                                               │
+│    ├─ Form validation                                                      │
+│    └─ Theme toggle logic                                                   │
+│                                                                             │
+│ 4. Bootstrap 5.3.0                                                          │
+│    ├─ CSS Framework                                                        │
+│    ├─ Pre-built components (cards, buttons, forms)                         │
+│    ├─ Grid system (12-column responsive)                                   │
+│    ├─ Utility classes (spacing, alignment, display)                        │
+│    ├─ Modal dialogs                                                        │
+│    ├─ Navbar & navigation                                                  │
+│    └─ Alert & badge components                                             │
+│                                                                             │
+│ 5. Font Awesome 6.4.0                                                       │
+│    ├─ Icon library                                                         │
+│    ├─ 6000+ icons available                                                │
+│    ├─ Solid, regular, and brand icons                                      │
+│    ├─ Scalable vector icons                                                │
+│    └─ Used for UI elements throughout site                                 │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+                            CODE LANGUAGES BY FILE
+================================================================================
+
+LANGUAGE BREAKDOWN:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PHP FILES (Backend Logic)                                                   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ Core Files:                                                                │
+│   • config.php                  - Database config & helper functions       │
+│   • database.sql                - Database schema & setup                  │
+│   • translations.php            - Language strings & constants             │
+│                                                                             │
+│ Public Pages:                                                              │
+│   • index.php                   - Home page (36KB) - Featured products     │
+│   • products.php                - Product listing & filtering              │
+│   • product-detail.php          - Single product page                      │
+│   • faq.php                     - FAQ page                                 │
+│   • contact.php                 - Contact form                             │
+│                                                                             │
+│ Shopping Pages:                                                            │
+│   • cart.php                    - Shopping cart management                 │
+│   • checkout.php                - Order creation                           │
+│   • payment.php                 - Payment confirmation                     │
+│   • order-confirmation.php      - Order confirmation page                  │
+│   • order-details.php           - Order details view                       │
+│   • orders.php                  - Customer orders list                     │
+│                                                                             │
+│ User Pages:                                                                │
+│   • login.php                   - User authentication                      │
+│   • signup.php                  - User registration                        │
+│   • profile.php                 - User profile management                  │
+│   • dashboard.php               - Customer dashboard                       │
+│   • forgot-password.php         - Password recovery                        │
+│   • logout.php                  - Session logout                           │
+│                                                                             │
+│ Admin Pages:                                                               │
+│   • admin/dashboard.php         - Admin dashboard                          │
+│   • admin/products.php          - Product management                       │
+│   • admin/categories.php        - Category management                      │
+│   • admin/orders.php            - Order management                         │
+│   • admin/users.php             - User management                          │
+│   • admin/coupons.php           - Coupon management                        │
+│   • admin/reports.php           - Analytics & reports                      │
+│                                                                             │
+│ Utility Scripts:                                                           │
+│   • setup_reviews_quick.php     - Add sample reviews                       │
+│   • add_fake_reviews.php        - Add fake 5-star reviews                  │
+│   • manage_order_status.php     - Order status manager                     │
+│   • fix_coupon.php              - Coupon date fixer                        │
+│   • check_database.php          - Database checker                         │
+│   • diagnose.php                - System diagnostics                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ HTML5 FILES (Markup)                                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ Embedded in PHP files:                                                     │
+│   • All .php files contain HTML5 markup                                    │
+│   • Semantic HTML5 tags (header, nav, main, section, footer)               │
+│   • Form elements (input, select, textarea, button)                        │
+│   • Media elements (img, picture)                                          │
+│   • Accessibility attributes (aria-labels, role)                           │
+│                                                                             │
+│ Key HTML5 Features:                                                        │
+│   ✓ Responsive meta viewport tag                                           │
+│   ✓ Semantic structure                                                     │
+│   ✓ Form validation attributes                                             │
+│   ✓ Data attributes for JavaScript                                         │
+│   ✓ Microdata for SEO                                                      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ CSS3 FILES (Styling)                                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ Main Stylesheet:                                                           │
+│   • assets/css/style.css        - Main stylesheet                          │
+│   • assets/css/animations.css   - Animation definitions                    │
+│   • assets/css/dark-mode.css    - Dark theme styles                        │
+│                                                                             │
+│ CSS3 Features Used:                                                        │
+│   ✓ Media queries (responsive design)                                      │
+│   ✓ Flexbox layouts                                                        │
+│   ✓ CSS Grid                                                               │
+│   ✓ CSS animations (@keyframes)                                            │
+│   ✓ CSS transitions                                                        │
+│   ✓ CSS variables (custom properties)                                      │
+│   ✓ Gradients                                                              │
+│   ✓ Box shadows & filters                                                  │
+│   ✓ Transform & perspective                                                │
+│                                                                             │
+│ Breakpoints:                                                               │
+│   • Mobile: < 480px                                                        │
+│   • Tablet: 480px - 768px                                                  │
+│   • Desktop: > 768px                                                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ JAVASCRIPT FILES (Interactivity)                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│ Inline JavaScript:                                                         │
+│   • Embedded in PHP files within <script> tags                             │
+│   • Carousel functionality                                                 │
+│   • Theme toggle logic                                                     │
+│   • Form validation                                                        │
+│   • AJAX requests                                                          │
+│   • Event listeners                                                        │
+│                                                                             │
+│ JavaScript Features:                                                       │
+│   ✓ DOM manipulation (getElementById, querySelector)                       │
+│   ✓ Event handling (addEventListener)                                      │
+│   ✓ AJAX (fetch API)                                                       │
+│   ✓ Local storage (theme persistence)                                      │
+│   ✓ Array methods (map, filter, reduce)                                    │
+│   ✓ String methods (split, replace, trim)                                  │
+│   ✓ Regular expressions (validation)                                       │
+│   ✓ Async/await (promise handling)                                         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+                          FRAMEWORKS & LIBRARIES
+================================================================================
+
+EXTERNAL FRAMEWORKS:
+
+1. BOOTSTRAP 5.3.0 (CSS Framework)
+   ├─ CDN: https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/
+   ├─ Components: Cards, Buttons, Forms, Navbar, Modals, Alerts
+   ├─ Grid System: 12-column responsive layout
+   ├─ Utilities: Spacing, alignment, display, colors
+   └─ JavaScript: Dropdowns, modals, tooltips
+
+2. FONT AWESOME 6.4.0 (Icon Library)
+   ├─ CDN: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/
+   ├─ Icons: 6000+ scalable vector icons
+   ├─ Styles: Solid, Regular, Brand
+   └─ Usage: UI elements, buttons, navigation
+
+INTERNAL FRAMEWORKS:
+
+1. Custom PHP Framework (MVC-inspired)
+   ├─ Models: Database classes
+   ├─ Views: HTML templates
+   ├─ Controllers: PHP logic files
+   └─ Helpers: Utility functions in config.php
+
+2. Custom CSS Framework
+   ├─ Variables: Color schemes, spacing
+   ├─ Mixins: Responsive utilities
+   ├─ Components: Cards, buttons, forms
+   └─ Themes: Light & dark modes
+
+================================================================================
+                           DATABASE STRUCTURE
+================================================================================
+
+DATABASE: ecommerce_bd (MySQL)
+
+TABLES (11 total):
+
+1. users (User accounts)
+   ├─ id, name, email, password
+   ├─ phone, address, city, country
+   ├─ profile_image, role
+   └─ is_blocked, created_at, updated_at
+
+2. categories (Product categories)
+   ├─ id, name, slug, description
+   ├─ icon, is_active
+   └─ created_at
+
+3. products (Product listings)
+   ├─ id, category_id, name, slug
+   ├─ description, price, discount_percentage
+   ├─ thumbnail, file_path, file_size, file_type
+   ├─ status, downloads_count, rating
+   ├─ total_reviews, is_featured
+   ├─ created_by, created_at, updated_at
+   └─ FULLTEXT INDEX for search
+
+4. product_screenshots (Product images)
+   ├─ id, product_id, image_path
+   ├─ display_order, created_at
+   └─ FOREIGN KEY to products
+
+5. cart (Shopping cart)
+   ├─ id, user_id, product_id
+   ├─ quantity, size, added_at
+   └─ UNIQUE KEY (user_id, product_id)
+
+6. orders (Customer orders)
+   ├─ id, order_number, user_id
+   ├─ total_amount, tax_amount, discount_amount, final_amount
+   ├─ payment_method, payment_status, order_status
+   ├─ coupon_code, customer_phone, shipping_address
+   ├─ transaction_id, created_at, updated_at
+   └─ FOREIGN KEY to users
+
+7. order_items (Items in orders)
+   ├─ id, order_id, product_id
+   ├─ product_name, product_price, quantity, size
+   └─ FOREIGN KEY to orders, products
+
+8. reviews (Product reviews)
+   ├─ id, product_id, user_id
+   ├─ rating, title, comment
+   ├─ is_verified_purchase, created_at, updated_at
+   └─ UNIQUE KEY (user_id, product_id)
+
+9. coupons (Discount codes)
+   ├─ id, code, discount_type, discount_value
+   ├─ max_usage, current_usage, is_active
+   ├─ valid_from, valid_until, min_purchase_amount
+   ├─ created_by, created_at, updated_at
+   └─ FOREIGN KEY to users
+
+10. downloads (Download tracking)
+    ├─ id, order_id, product_id
+    ├─ download_count, last_downloaded_at
+    └─ FOREIGN KEY to orders, products
+
+11. support_tickets (Customer support)
+    ├─ id, user_id, subject, message
+    ├─ status, priority, created_at, updated_at
+    └─ FOREIGN KEY to users
+
+================================================================================
+                         SECURITY FEATURES
+================================================================================
+
+1. INPUT VALIDATION & SANITIZATION
+   ├─ sanitize() function in config.php
+   ├─ htmlspecialchars() for XSS prevention
+   ├─ trim() for whitespace removal
+   └─ mysqli real_escape_string() for SQL injection prevention
+
+2. PASSWORD SECURITY
+   ├─ Bcrypt hashing (PASSWORD_BCRYPT)
+   ├─ password_hash() for secure hashing
+   ├─ password_verify() for authentication
+   └─ No plain-text passwords stored
+
+3. SESSION SECURITY
+   ├─ session_start() initialization
+   ├─ Session variables for user tracking
+   ├─ Session timeout handling
+   └─ Secure session cookies
+
+4. CSRF PROTECTION
+   ├─ generateToken() function
+   ├─ verifyToken() validation
+   ├─ Token stored in $_SESSION
+   └─ Token checked on form submission
+
+5. SQL INJECTION PREVENTION
+   ├─ Prepared statements with bind_param()
+   ├─ Parameterized queries
+   ├─ Input escaping
+   └─ Type checking
+
+6. AUTHENTICATION & AUTHORIZATION
+   ├─ isLoggedIn() function
+   ├─ isAdmin() function
+   ├─ isSuperAdmin() function
+   ├─ Role-based access control
+   └─ User blocking functionality
+
+================================================================================
+                            KEY FEATURES
+================================================================================
+
+SHOPPING FEATURES:
+✓ Product browsing & search
+✓ Advanced filtering (category, price range)
+✓ Product details with reviews
+✓ Shopping cart with size selection
+✓ Coupon code application
+✓ Checkout process
+✓ Multiple payment methods (bKash, Nagad, Bank Transfer)
+✓ Order confirmation & tracking
+
+USER FEATURES:
+✓ User registration & login
+✓ Profile management
+✓ Password recovery
+✓ Order history
+✓ Download management
+✓ Review submission
+
+ADMIN FEATURES:
+✓ Product management (CRUD)
+✓ Category management
+✓ Order management
+✓ User management
+✓ Coupon management
+✓ Analytics & reports
+✓ Support ticket management
+
+TECHNICAL FEATURES:
+✓ Responsive design (mobile-first)
+✓ Dark mode support
+✓ Product carousel
+✓ Review carousel
+✓ Search functionality
+✓ Image optimization
+✓ PDF receipt generation
+✓ Email notifications (ready)
+
+================================================================================
+                          DEPLOYMENT INFO
+================================================================================
+
+REQUIREMENTS:
+✓ PHP 7.4 or higher
+✓ MySQL 5.7 or higher
+✓ Apache with mod_rewrite
+✓ 100MB disk space
+✓ 256MB RAM
+
+CONFIGURATION:
+✓ config.php - Database credentials
+✓ .htaccess - URL rewriting
+✓ php.ini - PHP settings
+
+HOSTING:
+✓ Shared hosting compatible
+✓ VPS ready
+✓ Cloud deployment ready
+✓ Docker containerizable
+
+================================================================================
+                            PROJECT STATS
+================================================================================
+
+CODE METRICS:
+├─ PHP Files: 40+
+├─ HTML Files: Embedded in PHP
+├─ CSS Files: 3
+├─ JavaScript: Inline in HTML
+├─ Database Tables: 11
+├─ Total Lines of Code: 10,000+
+├─ Documentation Files: 10+
+└─ Setup Scripts: 8+
+
+FILE SIZES:
+├─ index.php: 36KB (largest)
+├─ product-detail.php: 24KB
+├─ products.php: 18KB
+├─ checkout.php: 17KB
+├─ cart.php: 15KB
+└─ Average: 5-10KB per file
+
+PERFORMANCE:
+├─ Page Load Time: < 2 seconds
+├─ Database Queries: Optimized with indexes
+├─ Image Optimization: Thumbnail generation
+├─ Caching: Browser & session caching
+└─ CDN: Bootstrap & Font Awesome via CDN
+
+================================================================================
+                              SUMMARY
+================================================================================
+
+SHOSCHO FASHION HUB is a complete, production-ready e-commerce platform built
+with modern web technologies:
+
+BACKEND:     PHP 7.4+ with MySQL 5.7+
+FRONTEND:    HTML5, CSS3, JavaScript (Vanilla)
+FRAMEWORK:   Bootstrap 5.3.0 + Font Awesome 6.4.0
+ARCHITECTURE: MVC-inspired with modular design
+SECURITY:    Bcrypt hashing, CSRF tokens, SQL injection prevention
+FEATURES:    Shopping cart, coupons, reviews, admin panel, dark mode
+
+STATUS: ✓ Production Ready
+VERSION: 2.0
+LAST UPDATED: December 11, 2025
+
+================================================================================

@@ -1,0 +1,270 @@
+================================================================================
+                    GITHUB UPLOAD - QUICK STEPS
+                E-Commerce with Recommendation System
+================================================================================
+
+COMPLETE GITHUB UPLOAD IN 5 MINUTES
+================================================================================
+
+STEP 1: CREATE GITHUB ACCOUNT (2 minutes)
+────────────────────────────────────────────────────────────────────────────
+
+1. Go to: https://github.com
+2. Click "Sign up"
+3. Fill in:
+   Email:    2221699@iub.edu.bd
+   Username: shafin-ahmed-shoscho
+   Password: Your strong password
+4. Verify email from inbox
+5. Done! You have GitHub account
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 2: INSTALL GIT (2 minutes)
+────────────────────────────────────────────────────────────────────────────
+
+1. Download from: https://git-scm.com/download/win
+2. Run installer
+3. Click "Next" for all prompts
+4. Click "Install"
+
+Verify installation:
+  Open Command Prompt and type: git --version
+  Should show: git version 2.x.x.windows.x
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 3: CONFIGURE GIT (1 minute)
+────────────────────────────────────────────────────────────────────────────
+
+Open Command Prompt and run:
+
+  git config --global user.name "Shafin Ahmed Shoscho"
+  git config --global user.email "2221699@iub.edu.bd"
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 4: CREATE GITHUB REPOSITORY (1 minute)
+────────────────────────────────────────────────────────────────────────────
+
+1. Log in to GitHub: https://github.com
+2. Click "+" icon (top right)
+3. Select "New repository"
+4. Fill in:
+   Repository name: E-Commerce-with-Recommendation-System
+   Description:     Full-featured e-commerce platform
+   Visibility:      Public
+5. Click "Create repository"
+6. COPY the repository URL (you'll need it!)
+
+Example: https://github.com/shafin-ahmed-shoscho/E-Commerce-with-Recommendation-System.git
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 5: UPLOAD YOUR PROJECT (5 minutes)
+────────────────────────────────────────────────────────────────────────────
+
+Open Command Prompt and run these commands ONE BY ONE:
+
+1. Navigate to your project:
+   cd "C:\xampp\htdocs\E-Commerce with Recommendation system"
+
+2. Initialize git:
+   git init
+
+3. Add all files:
+   git add .
+
+4. Commit files:
+   git commit -m "Initial commit: E-Commerce with Recommendation System"
+
+5. Add remote (replace URL with your repository URL):
+   git remote add origin https://github.com/shafin-ahmed-shoscho/E-Commerce-with-Recommendation-System.git
+
+6. Set branch name:
+   git branch -M main
+
+7. Push to GitHub:
+   git push -u origin main
+
+8. When prompted for password:
+   - Username: Your GitHub username
+   - Password: Your GitHub personal access token
+   
+   To get token:
+   a. Go to: https://github.com/settings/tokens
+   b. Click "Generate new token"
+   c. Select "Generate new token (classic)"
+   d. Check "repo" checkbox
+   e. Click "Generate token"
+   f. COPY the token
+   g. Use this token as password
+
+DONE! Your project is now on GitHub!
+
+================================================================================
+VERIFY UPLOAD
+================================================================================
+
+1. Go to: https://github.com/shafin-ahmed-shoscho/E-Commerce-with-Recommendation-System
+2. You should see all your files
+3. Share this link with your supervisor
+
+================================================================================
+FUTURE UPDATES
+================================================================================
+
+Whenever you make changes to your project:
+
+1. Open Command Prompt
+2. Navigate to project: cd "C:\xampp\htdocs\E-Commerce with Recommendation system"
+3. Check changes: git status
+4. Add changes: git add .
+5. Commit: git commit -m "Description of what you changed"
+6. Push: git push
+
+Example:
+  git add .
+  git commit -m "Fixed coupon discount calculation"
+  git push
+
+================================================================================
+COMMON COMMANDS
+================================================================================
+
+Check status:
+  git status
+
+View commit history:
+  git log
+
+Add files:
+  git add .
+  git add filename.php
+
+Commit:
+  git commit -m "Your message"
+
+Push:
+  git push
+
+Pull (get latest from GitHub):
+  git pull
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "fatal: not a git repository"
+Solution: Make sure you're in the right directory
+  cd "C:\xampp\htdocs\E-Commerce with Recommendation system"
+  git init
+
+Problem: "Permission denied"
+Solution: Use personal access token instead of password
+  https://github.com/settings/tokens
+
+Problem: "fatal: remote origin already exists"
+Solution: Remove and re-add remote
+  git remote remove origin
+  git remote add origin YOUR_URL
+
+Problem: "Please tell me who you are"
+Solution: Configure git
+  git config --global user.name "Shafin Ahmed Shoscho"
+  git config --global user.email "2221699@iub.edu.bd"
+
+================================================================================
+IMPORTANT FILES TO INCLUDE
+================================================================================
+
+Make sure these are uploaded:
+
+✓ All PHP files (index.php, config.php, etc.)
+✓ admin/ folder
+✓ assets/ folder (CSS, JS, images)
+✓ database.sql
+✓ Documentation files (SRS_REPORT.md, PROJECT_PROPOSAL.md)
+✓ .gitignore file
+
+Do NOT upload:
+✗ Sensitive passwords
+✗ Large files (> 100MB)
+✗ Temporary files
+✗ System files (.DS_Store, Thumbs.db)
+
+================================================================================
+CREATE .GITIGNORE FILE
+================================================================================
+
+1. Open Notepad
+2. Copy this content:
+
+# Database files
+*.sql
+*.db
+
+# Configuration with passwords
+config.php
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+3. Save as: .gitignore
+   - File name: .gitignore
+   - Save as type: All Files
+   - Location: C:\xampp\htdocs\E-Commerce with Recommendation system
+
+4. Place in your project root before uploading
+
+================================================================================
+GITHUB REPOSITORY LINK
+================================================================================
+
+After uploading, your project will be at:
+
+https://github.com/shafin-ahmed-shoscho/E-Commerce-with-Recommendation-System
+
+Share this link with your supervisor!
+
+================================================================================
+SUMMARY
+================================================================================
+
+Total time: ~15 minutes
+
+1. Create GitHub account (2 min)
+2. Install Git (2 min)
+3. Configure Git (1 min)
+4. Create repository (1 min)
+5. Upload project (5 min)
+6. Verify (2 min)
+
+Result: Your project is on GitHub and accessible to your supervisor!
+
+================================================================================
+NEED HELP?
+================================================================================
+
+Git Documentation:     https://git-scm.com/doc
+GitHub Guides:         https://guides.github.com
+GitHub Help:           https://help.github.com
+Git Cheat Sheet:       https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
+
+================================================================================
+
+Last Updated: December 11, 2025
+Status: Ready to Use
+
+Good luck! 🚀
+
+================================================================================

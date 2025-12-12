@@ -1,0 +1,698 @@
+================================================================================
+                           PROJECT PROPOSAL
+                E-Commerce with Recommendation System
+================================================================================
+
+DOCUMENT INFORMATION
+================================================================================
+
+Project Title:              E-Commerce with Recommendation System
+Student ID:                 2221699
+Student Name:               Shafin Ahmed Shoscho
+Student Email:              2221699@iub.edu.bd
+Student Contact:            01739221786
+
+Project Supervisor:         Shafin Ahmed Shoscho
+Supervisor Email:           2221699@iub.edu.bd
+Supervisor Contact:         01739221786
+
+Institution:                Independent University Bangladesh (IUB)
+Course Code:                CSE309
+Document Version:           1.0
+Date Created:               December 11, 2025
+Status:                     Proposal & Planning
+
+================================================================================
+ABSTRACT
+================================================================================
+
+The E-Commerce with Recommendation System is a comprehensive web-based platform
+designed to provide a seamless online shopping experience for fashion products.
+This project aims to develop a full-featured e-commerce system with advanced
+functionalities including product browsing, shopping cart management, secure
+payment processing, customer reviews and ratings, and a robust admin management
+panel.
+
+The system will be built using modern web technologies including PHP 7.4+ for
+backend logic, MySQL 5.7+ for data management, and HTML5/CSS3/JavaScript for
+responsive frontend design. The platform will support multiple payment methods
+(bKash, Nagad, Bank Transfer), implement a coupon-based discount system, and
+provide comprehensive order tracking capabilities.
+
+Key features include:
+  • User authentication and profile management
+  • Advanced product search and filtering
+  • Dynamic shopping cart with size selection
+  • Secure checkout and payment processing
+  • Customer review and rating system
+  • Comprehensive admin dashboard
+  • Dark mode support
+  • Responsive design for all devices
+
+The project will be completed in phases, with each phase delivering specific
+functionalities. The system is designed to be scalable, secure, and maintainable,
+following industry best practices for web application development.
+
+================================================================================
+1. PROJECT OVERVIEW
+================================================================================
+
+1.1 PROJECT DESCRIPTION
+
+The E-Commerce with Recommendation System is a full-featured online shopping
+platform specifically designed for fashion products. The system provides a
+complete shopping workflow from product discovery to order fulfillment, with
+emphasis on user experience, security, and administrative control.
+
+1.2 PROBLEM STATEMENT
+
+Currently, many small to medium-sized fashion retailers lack a professional
+online presence. They need a comprehensive e-commerce solution that:
+
+  • Allows customers to browse and purchase products online
+  • Provides secure payment processing
+  • Enables customer feedback through reviews and ratings
+  • Offers administrative tools for inventory and order management
+  • Supports promotional campaigns through coupon codes
+  • Tracks orders and manages delivery status
+
+1.3 PROPOSED SOLUTION
+
+This project proposes a complete e-commerce platform that addresses all the
+above requirements. The system will be:
+
+  • User-Friendly: Intuitive interface for both customers and administrators
+  • Secure: Implements industry-standard security practices
+  • Scalable: Can handle growing number of products and users
+  • Responsive: Works seamlessly on all devices (mobile, tablet, desktop)
+  • Feature-Rich: Includes advanced features like recommendations and reviews
+
+================================================================================
+2. PROJECT OBJECTIVES
+================================================================================
+
+2.1 PRIMARY OBJECTIVES
+
+  1. Develop a fully functional e-commerce platform for fashion products with
+     complete shopping workflow
+
+  2. Implement secure payment processing supporting multiple payment methods
+
+  3. Create a comprehensive admin management system for product and order
+     management
+
+  4. Enable customer engagement through reviews, ratings, and recommendations
+
+2.2 SECONDARY OBJECTIVES
+
+  1. Implement a recommendation system based on user behavior and product
+     ratings
+
+  2. Provide detailed analytics and reporting for administrators
+
+  3. Support multiple languages and currencies (extensible)
+
+  4. Implement dark mode for enhanced user experience
+
+  5. Ensure WCAG 2.1 accessibility compliance
+
+  6. Optimize performance for fast page load times
+
+2.3 SPECIFIC GOALS
+
+  • Goal 1: Complete product catalog management with 1000+ products support
+  • Goal 2: Process 100+ orders per day with real-time tracking
+  • Goal 3: Maintain 99.5% system uptime
+  • Goal 4: Achieve < 2 second page load time
+  • Goal 5: Support 1000+ concurrent users
+
+================================================================================
+3. SCOPE & FEATURES
+================================================================================
+
+3.1 IN-SCOPE FEATURES
+
+User Management
+  • User registration and email verification
+  • Secure login/logout with session management
+  • User profile management and password change
+  • Password recovery via email
+  • User role management (customer, admin)
+
+Product Management
+  • Product catalog with 1000+ products support
+  • Product categorization (Apparel, Shoes, Watches, etc.)
+  • Advanced search with full-text search capability
+  • Product filtering by category, price, and rating
+  • Product details with multiple images
+  • Product reviews and ratings (1-5 stars)
+  • Featured products showcase
+
+Shopping Features
+  • Shopping cart with persistent storage
+  • Dynamic size selection based on product category
+  • Quantity management
+  • Cart total calculation with tax
+  • Coupon code application and validation
+  • Discount calculation and display
+
+Checkout & Payment
+  • Secure checkout process
+  • Shipping address collection
+  • Multiple payment methods:
+    - bKash integration
+    - Nagad integration
+    - Bank transfer option
+  • Order confirmation and email notification
+  • Payment status tracking
+
+Order Management
+  • Order creation and tracking
+  • Order status management (pending, processing, shipped, delivered)
+  • Order history for customers
+  • Order details view with items and pricing
+  • Download order receipt/invoice
+
+Admin Features
+  • Admin dashboard with statistics
+  • Product management (CRUD operations)
+  • Category management
+  • Order management and status updates
+  • User management and blocking
+  • Coupon management
+  • Sales reports and analytics
+  • Order status management tool
+
+Additional Features
+  • Dark mode toggle
+  • Responsive design (mobile-first)
+  • FAQ page
+  • Contact form
+  • Customer support tickets
+  • PDF receipt generation
+
+3.2 OUT-OF-SCOPE FEATURES
+
+  • Mobile app (native iOS/Android)
+  • Advanced AI-based recommendations
+  • Multi-language support
+  • Multi-currency support
+  • Inventory management system
+  • Shipping integration with courier services
+  • Email marketing automation
+  • Social media integration
+
+3.3 CONSTRAINTS
+
+  • Technical: PHP 7.4+, MySQL 5.7+, Apache server
+  • Time: 4-6 weeks for complete development
+  • Budget: Limited to open-source and free tools
+  • Scalability: Initial design for 1000 concurrent users
+
+================================================================================
+4. PROJECT RESOURCES
+================================================================================
+
+4.1 HUMAN RESOURCES
+
+Role                Responsibility                              Hours/Week
+────────────────────────────────────────────────────────────────────────────
+Developer           Full-stack development                      40
+Project Manager     Planning & coordination                     10
+Supervisor          Review & guidance                           5
+
+4.2 HARDWARE RESOURCES
+
+Resource                Specification                           Quantity
+────────────────────────────────────────────────────────────────────────────
+Development Machine     Intel i5/i7, 8GB RAM, SSD              1
+Web Server              Apache 2.4+                             1
+Database Server         MySQL 5.7+                              1
+Testing Devices         Desktop, Laptop, Mobile                 3+
+
+4.3 SOFTWARE RESOURCES
+
+Software            Version     Purpose                         Cost
+────────────────────────────────────────────────────────────────────────────
+XAMPP               Latest      Development environment         Free
+PHP                 7.4+        Backend language               Free
+MySQL               5.7+        Database                       Free
+Apache              2.4+        Web server                     Free
+Bootstrap           5.3.0       UI framework                   Free
+Font Awesome        6.4.0       Icons                          Free
+VS Code             Latest      Code editor                    Free
+phpMyAdmin          Latest      Database management            Free
+Git                 Latest      Version control                Free
+
+4.4 INFRASTRUCTURE RESOURCES
+
+  • Development Server: Local XAMPP installation
+  • Database: MySQL database (ecommerce_bd)
+  • File Storage: Local file system for uploads
+  • Version Control: Git repository
+  • Documentation: Markdown files and text documents
+
+4.5 KNOWLEDGE RESOURCES
+
+  • PHP documentation
+  • MySQL documentation
+  • Bootstrap documentation
+  • Web development best practices
+  • Security guidelines (OWASP)
+  • E-commerce standards
+
+================================================================================
+5. TECHNOLOGY STACK
+================================================================================
+
+5.1 BACKEND TECHNOLOGIES
+
+Technology          Version     Purpose
+────────────────────────────────────────────────────────────────────────────
+PHP                 7.4+        Server-side scripting
+MySQL               5.7+        Relational database
+Apache              2.4+        Web server
+MySQLi              Native      Database driver
+
+5.2 FRONTEND TECHNOLOGIES
+
+Technology          Version     Purpose
+────────────────────────────────────────────────────────────────────────────
+HTML5               Latest      Semantic markup
+CSS3                Latest      Responsive styling
+JavaScript          ES6+        Interactivity
+Bootstrap           5.3.0       UI framework
+Font Awesome        6.4.0       Icon library
+
+5.3 DEVELOPMENT TOOLS
+
+Tool                Version     Purpose
+────────────────────────────────────────────────────────────────────────────
+XAMPP               Latest      Development environment
+VS Code             Latest      Code editor
+phpMyAdmin          Latest      Database management
+Git                 Latest      Version control
+Postman             Latest      API testing
+
+5.4 ARCHITECTURE PATTERN
+
+  • Pattern: MVC-inspired (Model-View-Controller)
+  • Database: Relational (MySQL)
+  • API Style: RESTful (for future mobile apps)
+  • Frontend: Progressive enhancement
+
+================================================================================
+6. TENTATIVE TASK LIST
+================================================================================
+
+PHASE 1: PLANNING & SETUP (WEEK 1)
+────────────────────────────────────────────────────────────────────────────
+
+1.1 Project Planning
+  [ ] Define project scope and objectives
+  [ ] Create detailed project timeline
+  [ ] Identify risks and mitigation strategies
+  [ ] Prepare project documentation
+
+1.2 Environment Setup
+  [ ] Install and configure XAMPP
+  [ ] Set up development environment
+  [ ] Create project directory structure
+  [ ] Initialize Git repository
+
+1.3 Database Design
+  [ ] Design database schema
+  [ ] Create ER diagram
+  [ ] Define table structures
+  [ ] Set up database (ecommerce_bd)
+
+Deliverables: Project plan, database schema, development environment ready
+
+────────────────────────────────────────────────────────────────────────────
+
+PHASE 2: CORE DEVELOPMENT (WEEK 2-3)
+────────────────────────────────────────────────────────────────────────────
+
+2.1 User Management Module
+  [ ] Create users table
+  [ ] Implement user registration
+  [ ] Implement user login/logout
+  [ ] Implement password hashing (bcrypt)
+  [ ] Implement session management
+  [ ] Create login page
+  [ ] Create signup page
+  [ ] Create password recovery functionality
+
+2.2 Product Management Module
+  [ ] Create categories table
+  [ ] Create products table
+  [ ] Create product_screenshots table
+  [ ] Implement product CRUD operations
+  [ ] Create product listing page
+  [ ] Implement search functionality
+  [ ] Implement filtering (category, price, rating)
+  [ ] Create product detail page
+  [ ] Implement product image gallery
+
+2.3 Shopping Cart Module
+  [ ] Create cart table
+  [ ] Implement add to cart functionality
+  [ ] Implement cart display
+  [ ] Implement quantity update
+  [ ] Implement remove from cart
+  [ ] Implement cart persistence
+  [ ] Create cart page
+  [ ] Implement size selection logic
+
+2.4 Frontend Development
+  [ ] Create base HTML template
+  [ ] Implement responsive CSS
+  [ ] Create navigation bar
+  [ ] Create footer
+  [ ] Implement dark mode toggle
+  [ ] Add Font Awesome icons
+  [ ] Implement Bootstrap components
+
+Deliverables: User management, product catalog, shopping cart functionality
+
+────────────────────────────────────────────────────────────────────────────
+
+PHASE 3: PAYMENT & ORDERS (WEEK 4)
+────────────────────────────────────────────────────────────────────────────
+
+3.1 Coupon System
+  [ ] Create coupons table
+  [ ] Implement coupon validation
+  [ ] Implement discount calculation
+  [ ] Create coupon management page
+  [ ] Implement coupon application in cart
+
+3.2 Checkout Module
+  [ ] Create checkout page
+  [ ] Implement address collection
+  [ ] Implement order creation
+  [ ] Create orders table
+  [ ] Create order_items table
+  [ ] Implement order confirmation
+
+3.3 Payment Module
+  [ ] Create payment page
+  [ ] Implement payment method selection
+  [ ] Implement bKash integration (placeholder)
+  [ ] Implement Nagad integration (placeholder)
+  [ ] Implement Bank Transfer option
+  [ ] Implement payment status tracking
+  [ ] Create order confirmation page
+
+3.4 Order Management
+  [ ] Create order tracking page
+  [ ] Implement order history
+  [ ] Implement order details view
+  [ ] Implement order status updates
+  [ ] Create PDF receipt generation
+
+Deliverables: Complete checkout flow, payment integration, order management
+
+────────────────────────────────────────────────────────────────────────────
+
+PHASE 4: REVIEWS & ADMIN (WEEK 5)
+────────────────────────────────────────────────────────────────────────────
+
+4.1 Reviews & Ratings Module
+  [ ] Create reviews table
+  [ ] Implement review submission
+  [ ] Implement review display
+  [ ] Implement rating calculation
+  [ ] Create review carousel on home page
+  [ ] Implement review validation
+
+4.2 Admin Dashboard
+  [ ] Create admin authentication
+  [ ] Create admin dashboard
+  [ ] Implement product management admin
+  [ ] Implement category management admin
+  [ ] Implement order management admin
+  [ ] Implement user management admin
+  [ ] Implement coupon management admin
+  [ ] Create reports and analytics page
+
+4.3 Admin Tools
+  [ ] Create order status manager
+  [ ] Create coupon fixer tool
+  [ ] Create database checker tool
+  [ ] Create system diagnostics tool
+
+Deliverables: Review system, admin panel, management tools
+
+────────────────────────────────────────────────────────────────────────────
+
+PHASE 5: TESTING & OPTIMIZATION (WEEK 6)
+────────────────────────────────────────────────────────────────────────────
+
+5.1 Testing
+  [ ] Unit testing of functions
+  [ ] Integration testing of modules
+  [ ] System testing of workflows
+  [ ] Security testing (SQL injection, XSS, CSRF)
+  [ ] Performance testing
+  [ ] User acceptance testing
+
+5.2 Optimization
+  [ ] Database query optimization
+  [ ] Image optimization
+  [ ] Code refactoring
+  [ ] Performance tuning
+  [ ] Security hardening
+
+5.3 Documentation
+  [ ] Technical documentation
+  [ ] User documentation
+  [ ] API documentation
+  [ ] Deployment guide
+  [ ] Maintenance guide
+
+5.4 Deployment
+  [ ] Final testing
+  [ ] Backup procedures
+  [ ] Deployment to server
+  [ ] Post-deployment verification
+
+Deliverables: Tested system, documentation, deployed application
+
+────────────────────────────────────────────────────────────────────────────
+
+PHASE 6: FINAL REVIEW & SUBMISSION (WEEK 6-7)
+────────────────────────────────────────────────────────────────────────────
+
+6.1 Final Review
+  [ ] Code review
+  [ ] Documentation review
+  [ ] Feature verification
+  [ ] Bug fixes
+
+6.2 Submission
+  [ ] Prepare project report
+  [ ] Prepare presentation
+  [ ] Submit to supervisor
+  [ ] Present project
+
+Deliverables: Final project, presentation, all documentation
+
+================================================================================
+7. TIMELINE & MILESTONES
+================================================================================
+
+7.1 GANTT CHART OVERVIEW
+
+Week 1:  [Planning & Setup]
+Week 2:  [Core Development - Part 1]
+Week 3:  [Core Development - Part 2]
+Week 4:  [Payment & Orders]
+Week 5:  [Reviews & Admin]
+Week 6:  [Testing & Optimization]
+Week 7:  [Final Review & Submission]
+
+7.2 KEY MILESTONES
+
+Milestone                           Target Date         Status
+────────────────────────────────────────────────────────────────────────────
+Project Planning Complete           Dec 15, 2025        Pending
+Database Design Complete            Dec 15, 2025        Pending
+User Management Module              Dec 18, 2025        Pending
+Product & Cart Module               Dec 22, 2025        Pending
+Payment & Orders Module             Dec 25, 2025        Pending
+Reviews & Admin Module              Dec 29, 2025        Pending
+Testing Complete                    Jan 2, 2026         Pending
+Final Submission                    Jan 5, 2026         Pending
+
+================================================================================
+8. RISK ANALYSIS
+================================================================================
+
+8.1 TECHNICAL RISKS
+
+Risk                                Probability Impact  Mitigation
+────────────────────────────────────────────────────────────────────────────
+Database performance issues         Medium      High    Implement indexing,
+                                                        query optimization
+
+Payment gateway integration delays   Medium      High    Use placeholder
+                                                        integration, plan ahead
+
+Security vulnerabilities            Low         Critical Follow OWASP
+                                                        guidelines, security
+                                                        testing
+
+Browser compatibility issues        Low         Medium  Test on multiple
+                                                        browsers
+
+Server downtime                     Low         High    Implement backup
+                                                        procedures
+
+8.2 PROJECT RISKS
+
+Risk                                Probability Impact  Mitigation
+────────────────────────────────────────────────────────────────────────────
+Scope creep                         High        Medium  Strict scope
+                                                        management, change
+                                                        control
+
+Time overrun                        Medium      High    Buffer time in
+                                                        schedule, prioritize
+                                                        features
+
+Resource unavailability             Low         Medium  Plan ahead, document
+                                                        processes
+
+Requirement changes                 Medium      Medium  Regular communication
+                                                        with supervisor
+
+8.3 RISK MITIGATION STRATEGY
+
+  1. Regular Testing: Implement continuous testing throughout development
+  2. Documentation: Maintain detailed documentation for future reference
+  3. Version Control: Use Git for code management and rollback capability
+  4. Backup: Regular database and file backups
+  5. Communication: Weekly updates with supervisor
+  6. Buffer Time: 20% buffer in schedule for unexpected issues
+
+================================================================================
+9. BUDGET ESTIMATION
+================================================================================
+
+9.1 DEVELOPMENT COST BREAKDOWN
+
+Item                        Cost        Notes
+────────────────────────────────────────────────────────────────────────────
+Software Licenses           $0          All open-source tools
+Hosting (3 months)          $0          Local development
+Domain Name                 $0          Not required for project
+SSL Certificate             $0          Self-signed for development
+────────────────────────────────────────────────────────────────────────────
+TOTAL                       $0          All free/open-source
+
+9.2 TIME INVESTMENT
+
+Phase                       Hours       Cost (@ $20/hr)
+────────────────────────────────────────────────────────────────────────────
+Planning & Setup            40          $800
+Core Development            80          $1,600
+Payment & Orders            40          $800
+Reviews & Admin             40          $800
+Testing & Optimization      40          $800
+Documentation               20          $400
+────────────────────────────────────────────────────────────────────────────
+TOTAL                       260 hours   $5,200
+
+9.3 RESOURCE COST
+
+Resource                    Cost        Notes
+────────────────────────────────────────────────────────────────────────────
+Development Machine         $0          Already available
+Software Tools              $0          All free/open-source
+Hosting                     $0          Local development
+────────────────────────────────────────────────────────────────────────────
+TOTAL                       $0          No additional cost
+
+================================================================================
+10. SUCCESS CRITERIA
+================================================================================
+
+10.1 FUNCTIONAL SUCCESS CRITERIA
+
+  [ ] All 60+ functional requirements implemented
+  [ ] All 30+ non-functional requirements met
+  [ ] Complete shopping workflow functional
+  [ ] Payment processing working
+  [ ] Admin panel fully operational
+  [ ] Review system functional
+  [ ] Search and filtering working
+  [ ] Dark mode toggle functional
+  [ ] Responsive design on all devices
+
+10.2 PERFORMANCE SUCCESS CRITERIA
+
+  [ ] Page load time < 2 seconds
+  [ ] Search results < 1 second
+  [ ] Database queries < 500ms
+  [ ] Support 1000+ concurrent users
+  [ ] Handle 10,000+ products
+  [ ] Support 100,000+ orders
+
+10.3 SECURITY SUCCESS CRITERIA
+
+  [ ] No SQL injection vulnerabilities
+  [ ] No XSS vulnerabilities
+  [ ] CSRF protection implemented
+  [ ] Passwords hashed with bcrypt
+  [ ] Session security implemented
+  [ ] HTTPS ready
+  [ ] Input validation on all forms
+
+10.4 QUALITY SUCCESS CRITERIA
+
+  [ ] Code follows standards
+  [ ] Well-documented code
+  [ ] Comprehensive documentation
+  [ ] All tests passing
+  [ ] Zero critical bugs
+  [ ] User feedback positive
+
+10.5 PROJECT SUCCESS CRITERIA
+
+  [ ] Delivered on time
+  [ ] Within budget
+  [ ] All requirements met
+  [ ] Supervisor approval
+  [ ] Successful presentation
+  [ ] Ready for deployment
+
+================================================================================
+APPROVAL & SIGN-OFF
+================================================================================
+
+Role                Name                    Signature           Date
+────────────────────────────────────────────────────────────────────────────
+Student             Shafin Ahmed Shoscho    ________________    __________
+
+Supervisor          Shafin Ahmed Shoscho    ________________    __________
+
+================================================================================
+DOCUMENT REVISION HISTORY
+================================================================================
+
+Version     Date            Author                  Changes
+────────────────────────────────────────────────────────────────────────────
+1.0         Dec 11, 2025    Shafin Ahmed Shoscho    Initial proposal
+
+================================================================================
+
+Document Status:    PROPOSAL
+Last Updated:       December 11, 2025
+Next Review:        Upon supervisor feedback
+
+This Project Proposal document outlines the complete plan for the E-Commerce
+with Recommendation System project. All sections can be customized based on
+supervisor feedback and project requirements.
+
+================================================================================

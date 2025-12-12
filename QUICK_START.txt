@@ -1,0 +1,193 @@
+================================================================================
+                    Shoscho Fashion Hub - Quick Start Guide
+================================================================================
+
+📍 Project Location:
+   c:\xampp\htdocs\E-Commerce with Recommendation system\
+
+================================================================================
+                              Get Started in 5 Minutes
+================================================================================
+
+Step 1: Start XAMPP
+   ✓ Open XAMPP Control Panel
+   ✓ Start Apache
+   ✓ Start MySQL
+
+Step 2: Create Database
+   ✓ Open in browser: http://localhost/phpmyadmin
+   ✓ Create new database: ecommerce_bd
+   ✓ Import database.sql file
+
+Step 3: Create Folders
+   ✓ Create uploads folder
+   ✓ Create uploads/products folder
+   ✓ Create uploads/profiles folder
+
+Step 4: Open Website
+   ✓ Open in browser: http://localhost/E-Commerce%20with%20Recommendation%20system/
+
+Step 5: Login
+   ✓ Email: admin@shoscho.com
+   ✓ Password: Shoscho@123
+
+================================================================================
+                              Important Links
+================================================================================
+
+🏠 Home Page
+   http://localhost/E-Commerce%20with%20Recommendation%20system/
+
+👨‍💼 Admin Panel
+   http://localhost/E-Commerce%20with%20Recommendation%20system/admin/dashboard.php
+
+================================================================================
+                              Default Accounts
+================================================================================
+
+Admin Account:
+   Email: admin@shoscho.com
+   Password: Shoscho@123
+
+New User:
+   Create from Sign Up page: /signup.php
+
+================================================================================
+                              Main Features
+================================================================================
+
+User Side:
+   ✓ Product browsing and search
+   ✓ Shopping cart
+   ✓ Checkout and payment
+   ✓ Order tracking
+   ✓ Download management
+   ✓ Profile management
+
+Admin Side:
+   ✓ Product management
+   ✓ Order management
+   ✓ User management
+   ✓ Coupon management
+   ✓ Reports and analytics
+   ✓ Settings configuration
+
+================================================================================
+                              File Guide
+================================================================================
+
+Configuration:
+   config.php                 - Database and site settings
+   database.sql              - Database schema
+
+User Pages:
+   index.php                 - Home page
+   products.php              - Product listing
+   product-detail.php        - Product details
+   cart.php                  - Shopping cart
+   checkout.php              - Checkout
+   payment.php               - Payment process
+   orders.php                - Order list
+   dashboard.php             - User dashboard
+   profile.php               - Profile editing
+
+Authentication:
+   signup.php                - New account
+   login.php                 - Login
+   logout.php                - Logout
+   forgot-password.php       - Password reset
+
+Admin Pages:
+   admin/dashboard.php       - Admin dashboard
+   admin/products.php        - Product management
+   admin/orders.php          - Order management
+   admin/users.php           - User management
+   admin/coupons.php         - Coupon management
+   admin/categories.php      - Category management
+   admin/support.php         - Support management
+   admin/settings.php        - Settings
+   admin/reports.php         - Reports
+
+Assets:
+   assets/css/style.css      - Main stylesheet
+   assets/js/script.js       - JavaScript functions
+
+Documentation:
+   README.md                 - Complete documentation
+   SETUP_INSTRUCTIONS.md     - Detailed setup guide
+   PROJECT_SUMMARY.md        - Project summary
+   QUICK_START.txt           - This file
+
+================================================================================
+                              Troubleshooting
+================================================================================
+
+Problem: "Database connection failed"
+Solution:
+   1. Check if MySQL is running
+   2. Verify database name in config.php
+   3. Check if database ecommerce_bd is created
+
+Problem: "Page not found"
+Solution:
+   1. Check if URL is correct
+   2. Make sure Apache is running
+   3. Verify folder name is correct
+
+Problem: "Login not working"
+Solution:
+   1. Check if database import was successful
+   2. Verify default admin user exists
+   3. Make sure cookies are enabled
+
+Problem: "File upload not working"
+Solution:
+   1. Create uploads folder
+   2. Set folder permission to 755
+   3. Create subfolders
+
+================================================================================
+                              Next Steps
+================================================================================
+
+1. Add Products:
+   ✓ Login to admin panel
+   ✓ Go to product management
+   ✓ Add new products
+
+2. Setup Categories:
+   ✓ Add categories as needed
+   ✓ Organize products into categories
+
+3. Connect Payment Gateway:
+   ✓ Add bKash API key
+   ✓ Add Nagad API key
+
+4. Customize:
+   ✓ Change site name
+   ✓ Add logo
+   ✓ Customize colors and styles
+
+================================================================================
+                              Contact
+================================================================================
+
+Email: info@shoscho.com
+Phone: +880 1700-000000
+Website: http://localhost/E-Commerce%20with%20Recommendation%20system/
+
+================================================================================
+                              Version Info
+================================================================================
+
+Project: Shoscho Fashion Hub
+Version: 1.0.0
+Status: Complete and Ready
+Created: 2024
+
+================================================================================
+
+Setup Complete! Now start adding products and launch your e-commerce 
+platform. Good luck!
+
+================================================================================
